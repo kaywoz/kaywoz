@@ -24,7 +24,7 @@ Down... it's down... Changed basically all the hypervisor hardware but will upda
 
 Meanwhile I did some translation for the XO-project, try it out! It's awesome if you are a post VMware-pandemonium survivor.
 
-## Healhchecks
+## Healthchecks
 
 <p>
   <a href="public services">
