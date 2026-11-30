@@ -24,13 +24,16 @@ Down... it's down... Changed basically all the hypervisor hardware but will upda
 
 Meanwhile I did some translation for the XO-project, try it out! It's awesome if you are a post VMware-pandemonium survivor.
 
-## Automation & Infrastructure
+## Healhchecks
 
 <p>
   <a href="public services">
     <img src="https://healthchecks.io/badge/10bf082e-0d94-4d53-a830-0adc6d8b87dd/t4BjUXyr-2/public.svg" alt="public services">
   </a>
-  
+
+## Automation & Infrastructure
+
+<p>
   <a href="https://github.com/kaywoz/home0ps/actions/workflows/readme-weekly.yml">
     <img src="https://github.com/kaywoz/home0ps/actions/workflows/readme-weekly.yml/badge.svg" alt="Weekly README Refresh">
   </a>
